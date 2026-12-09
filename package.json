@@ -1,0 +1,22 @@
+{
+  "name": "popolam-shared-expenses",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit",
+    "test:compile": "tsc -p tsconfig.test.json",
+    "test": "npm run test:compile && node scripts/fix-test-imports.mjs && node --test tests/*.test.mjs",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "typescript": "^5.4.0",
+    "vite": "^8.3.0"
+  },
+  "author": "Ринат К. и Никита Т. (ИТ-24107)",
+  "description": "Учебный проект по ООП на TypeScript: калькулятор совместных расходов."
+}
